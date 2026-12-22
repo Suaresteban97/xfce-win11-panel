@@ -1,0 +1,48 @@
+/* Mismos colores que la barra: cámbialos aquí. */
+@define-color cal_fondo #202228;
+@define-color cal_texto #e6ebef;
+@define-color cal_acento #5294e2;
+
+#calendario-barra { background: transparent; }
+
+#calendario-barra .fondo {
+  background-color: @cal_fondo;
+  color: @cal_texto;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 16px;
+}
+#calendario-barra label { color: inherit; font-size: 11pt; }
+#calendario-barra .fecha { font-size: 13pt; font-weight: bold; padding: 0 4px 4px 4px; }
+
+#calendario-barra button {
+  background: transparent;
+  color: @cal_texto;
+  border: none;
+  box-shadow: none;
+  text-shadow: none;
+  border-radius: 8px;
+  min-height: 34px;
+  min-width: 34px;
+  padding: 0 4px;
+  margin: 0;
+  transition: 120ms;
+}
+#calendario-barra button:hover { background-color: rgba(255, 255, 255, 0.12); }
+#calendario-barra button:active { background-color: rgba(255, 255, 255, 0.20); }
+#calendario-barra button:disabled { opacity: 0.35; }
+#calendario-barra .flecha label { font-size: 16pt; }
+#calendario-barra .titulo { min-width: 170px; }
+#calendario-barra .titulo label { font-weight: bold; }
+#calendario-barra .hoy-boton { color: @cal_acento; }
+
+#calendario-barra .semana { font-size: 10pt; color: rgba(230, 235, 239, 0.65); padding: 4px 0; }
+#calendario-barra .dia { min-width: 38px; min-height: 34px; border-radius: 8px; }
+#calendario-barra .fuera { color: rgba(230, 235, 239, 0.38); }
+
+#calendario-barra .dia.hoy,
+#calendario-barra .opcion.hoy {
+  background-color: @cal_acento;
+  color: #ffffff;
+  font-weight: bold;
+}
